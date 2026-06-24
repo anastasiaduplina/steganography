@@ -1,0 +1,44 @@
+name: steganography
+description: >-
+  Flutter plugin for encrypting text (AES-256-GCM, GOST Magma CTR) and hiding it
+  in PNG/JPEG images using native LSB and JPEG-DCT steganography on Android and iOS.
+version: 0.1.0
+homepage: https://github.com/anastasiaduplina/steganography
+repository: https://github.com/anastasiaduplina/steganography
+issue_tracker: https://github.com/anastasiaduplina/steganography/issues
+
+topics:
+  - steganography
+  - cryptography
+  - image
+  - security
+  - encryption
+
+environment:
+  sdk: ^3.5.4
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  args: ^2.7.0
+  ffi: ^2.1.4
+  cryptography: ^2.7.0
+  image: ^4.5.4
+
+executables:
+  steganography:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.steganography
+        pluginClass: SteganographyPlugin
+      ios:
+        pluginClass: SteganographyPlugin

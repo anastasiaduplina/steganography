@@ -1,0 +1,33 @@
+# This file tracks properties of this Flutter project.
+# Used by Flutter tool to assess capabilities and perform upgrades etc.
+#
+# This file should be version controlled and should not be manually edited.
+
+version:
+  revision: "8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2"
+  channel: "[user-branch]"
+
+project_type: plugin
+
+# Tracks metadata for the flutter migrate command
+migration:
+  platforms:
+    - platform: root
+      create_revision: 8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2
+      base_revision: 8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2
+    - platform: android
+      create_revision: 8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2
+      base_revision: 8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2
+    - platform: ios
+      create_revision: 8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2
+      base_revision: 8e4d4843c6f7f3bd50bd41614a88fb59d64ee0d2
+
+  # User provided section
+
+  # List of Local paths (relative to this file) that should be
+  # ignored by the migrate tool.
+  #
+  # Files that are not part of the templates will be ignored by default.
+  unmanaged_files:
+    - 'lib/main.dart'
+    - 'ios/Runner.xcodeproj/project.pbxproj'

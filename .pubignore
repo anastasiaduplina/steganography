@@ -1,0 +1,16 @@
+# Build / tooling (not part of the published package)
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+.metadata
+
+# Native build cache
+android/.cxx/
+
+# Example build artifacts
+example/build/
+example/.dart_tool/
+example/.flutter-plugins-dependencies
+
+# Generated API docs
+/doc/

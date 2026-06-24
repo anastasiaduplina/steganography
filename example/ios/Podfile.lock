@@ -1,0 +1,47 @@
+PODS:
+  - Flutter (1.0.0)
+  - gal (1.0.0):
+    - Flutter
+    - FlutterMacOS
+  - image_picker_ios (0.0.1):
+    - Flutter
+  - integration_test (0.0.1):
+    - Flutter
+  - libjpeg-turbo (3.1.1)
+  - stenography (0.1.0):
+    - Flutter
+    - libjpeg-turbo (~> 3.1)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - gal (from `.symlinks/plugins/gal/darwin`)
+  - image_picker_ios (from `.symlinks/plugins/image_picker_ios/ios`)
+  - integration_test (from `.symlinks/plugins/integration_test/ios`)
+  - libjpeg-turbo (from `../../ios/libjpeg-turbo.podspec`)
+  - stenography (from `.symlinks/plugins/stenography/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  gal:
+    :path: ".symlinks/plugins/gal/darwin"
+  image_picker_ios:
+    :path: ".symlinks/plugins/image_picker_ios/ios"
+  integration_test:
+    :path: ".symlinks/plugins/integration_test/ios"
+  libjpeg-turbo:
+    :podspec: "../../ios/libjpeg-turbo.podspec"
+  stenography:
+    :path: ".symlinks/plugins/stenography/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  gal: baecd024ebfd13c441269ca7404792a7152fde89
+  image_picker_ios: e0ece4aa2a75771a7de3fa735d26d90817041326
+  integration_test: 4a889634ef21a45d28d50d622cf412dc6d9f586e
+  libjpeg-turbo: b60075818a77afad62c09deb9f21cb9352cac314
+  stenography: 9ae5770222c4f9747cca41f9355da9b4cf892770
+
+PODFILE CHECKSUM: 75aacb7cd3b7eef55bf416f98b85cddb854e7ccc
+
+COCOAPODS: 1.16.2
